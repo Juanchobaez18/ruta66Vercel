@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Motocicletas - Ruta 66 Motos</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+<!-- Navegación -->
+<nav class="navbar">
+    <div class="container">
+        <div class="navbar-brand">
+            <h1>🏍️ Ruta 66 Motos</h1>
+        </div>
+        <ul class="navbar-menu">
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="motos.html" class="active">Motos</a></li>
+            <li><a href="repuestos.html">Repuestos</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="admin/login.html" class="btn-admin">Admin</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- Contenido -->
+<div class="container">
+    <section class="page-section">
+        <h2>Catálogo de Motocicletas</h2>
+        
+        <!-- Filtros -->
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">Todas</button>
+            <button class="filter-btn" data-filter="DISPONIBLE">Disponibles</button>
+            <button class="filter-btn" data-filter="VENDIDO">Vendidas</button>
+            <input type="text" id="searchMoto" placeholder="Buscar por marca o modelo..." class="search-input">
+        </div>
+
+        <!-- Grid de Motocicletas -->
+        <div class="motos-grid" id="motosGrid">
+            <!-- Se llena con JavaScript -->
+        </div>
+    </section>
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <p>&copy; 2024 Ruta 66 Motos. Todos los derechos reservados.</p>
+    </div>
+</footer>
+
+<!-- WhatsApp Float Button -->
+<a href="https://wa.me/573222169679" class="whatsapp-float" target="_blank">💬</a>
+
+<script src="../js/data.js"></script>
+<script src="../js/motos.js"></script>
+</body>
+</html>

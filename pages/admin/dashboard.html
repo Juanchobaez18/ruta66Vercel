@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Ruta 66 Motos Admin</title>
+    <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body class="admin-page">
+
+<div class="admin-container">
+    <!-- Sidebar -->
+    <aside class="admin-sidebar">
+        <div class="admin-logo">🏍️ Admin</div>
+        <nav class="admin-menu">
+            <a href="#" class="menu-item active" data-tab="dashboard">📊 Dashboard</a>
+            <a href="#" class="menu-item" data-tab="motos">🏍️ Motocicletas</a>
+            <a href="#" class="menu-item" data-tab="repuestos">🔩 Repuestos</a>
+            <a href="#" class="menu-item" data-tab="servicios">🔧 Servicios</a>
+            <a href="#" class="menu-item" data-tab="logout">🚪 Salir</a>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="admin-content">
+        <!-- DASHBOARD TAB -->
+        <div class="admin-tab active" id="dashboard">
+            <h2>Dashboard</h2>
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <h4>Total Motos</h4>
+                    <p class="stat-number" id="statTotalMotos">0</p>
+                </div>
+                <div class="stat-box">
+                    <h4>Disponibles</h4>
+                    <p class="stat-number" id="statMotosDisponibles">0</p>
+                </div>
+                <div class="stat-box">
+                    <h4>Vendidas</h4>
+                    <p class="stat-number" id="statMotosVendidas">0</p>
+                </div>
+                <div class="stat-box">
+                    <h4>Repuestos</h4>
+                    <p class="stat-number" id="statRepuestos">0</p>
+                </div>
+                <div class="stat-box">
+                    <h4>Servicios</h4>
+                    <p class="stat-number" id="statServicios">0</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- MOTOCICLETAS TAB -->
+        <div class="admin-tab" id="motos">
+            <div class="tab-header">
+                <h2>Gestión de Motocicletas</h2>
+                <button class="btn-primary" id="btnNuevaMoto">+ Nueva Moto</button>
+            </div>
+            <table class="admin-table">
+                <thead>
+                    <tr>
+                        <th>Marca</th>
+                        <th>Modelo</th>
+                        <th>CC</th>
+                        <th>Precio</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="motosList">
+                    <!-- Se llena con JavaScript -->
+                </tbody>
+            </table>
+        </div>
+
+        <!-- REPUESTOS TAB -->
+        <div class="admin-tab" id="repuestos">
+            <div class="tab-header">
+                <h2>Gestión de Repuestos</h2>
+                <button class="btn-primary" id="btnNuevoRepuesto">+ Nuevo Repuesto</button>
+            </div>
+            <table class="admin-table">
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Marca</th>
+                        <th>Categoría</th>
+                        <th>Precio</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="repuestosList">
+                    <!-- Se llena con JavaScript -->
+                </tbody>
+            </table>
+        </div>
+
+        <!-- SERVICIOS TAB -->
+        <div class="admin-tab" id="servicios">
+            <div class="tab-header">
+                <h2>Gestión de Servicios</h2>
+                <button class="btn-primary" id="btnNuevoServicio">+ Nuevo Servicio</button>
+            </div>
+            <table class="admin-table">
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Descripción</th>
+                        <th>Icono</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="serviciosList">
+                    <!-- Se llena con JavaScript -->
+                </tbody>
+            </table>
+        </div>
+    </main>
+</div>
+
+<!-- Modal para editar/crear -->
+<div id="modalForm" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h3 id="modalTitle">Nueva Moto</h3>
+        <form id="itemForm" onsubmit="handleSaveItem(event)">
+            <div id="formFields">
+                <!-- Se llena dinámicamente -->
+            </div>
+            <button type="submit" class="btn-primary">Guardar</button>
+        </form>
+    </div>
+</div>
+
+<script src="../../js/data.js"></script>
+<script src="../../js/admin-dashboard.js"></script>
+</body>
+</html>

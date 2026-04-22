@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - Ruta 66 Motos</title>
+    <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body class="admin-page">
+
+<div class="login-container">
+    <div class="login-box">
+        <h1>🏍️ Ruta 66 Motos</h1>
+        <h2>Panel Administrativo</h2>
+        
+        <form id="loginForm" onsubmit="handleLogin(event)">
+            <div class="form-group">
+                <label>Correo Electrónico</label>
+                <input type="email" id="email" placeholder="ruta66@admin.com" required>
+            </div>
+
+            <div class="form-group">
+                <label>Contraseña</label>
+                <input type="password" id="password" placeholder="Ingresa tu contraseña" required>
+            </div>
+
+            <button type="submit" class="btn-primary">Iniciar Sesión</button>
+
+            <a href="recover.html" class="forgot-password">¿Olvidaste tu contraseña?</a>
+        </form>
+
+        <div id="loginMessage" class="message"></div>
+    </div>
+</div>
+
+<script src="../../js/data.js"></script>
+<script src="../../js/admin-auth.js"></script>
+</body>
+</html>
